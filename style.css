@@ -1,0 +1,83 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: #fff;
+}
+
+/* ヘッダー */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+}
+
+#search {
+  width: 90%;
+  max-width: 400px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* グリッド */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* 220 → 300 に変更 */
+  gap: 20px;
+  padding: 20px;
+}
+
+/* カード */
+.card {
+  background: #1a1a1a;
+  border-radius: 20px; /* カード全体 */
+  overflow: hidden;
+  transition: 0.3s;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(255,255,255,0.2);
+}
+
+.card img {
+  width: 100%;        /* カードの幅に合わせる */
+  height: 350px;      /* 高さを固定 */
+  object-fit: cover;   /* 余分な部分を切り取りつつ画像をフィット */
+  border-radius: 15px; /* 角丸 */
+}
+
+.card-content {
+  padding: 10px;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.rarity {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.price {
+  color: #00ffcc;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: red;
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+}
